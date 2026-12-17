@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+keylogger-logs/
+malware-simulation-python/ransomware_simulated/key.key
+malware-simulation-python/ransomware_simulated/test-files/*.locked

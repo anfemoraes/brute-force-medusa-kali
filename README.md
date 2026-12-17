@@ -90,3 +90,7 @@ Para cada cenário, documente:
 - [Medusa – repositório oficial](https://github.com/jmk-foofus/medusa)
 - [DVWA – Damn Vulnerable Web Application](https://github.com/digininja/DVWA)
 - [Nmap – documentação oficial](https://nmap.org/docs.html)
+
+## Projeto complementar: malware simulado em Python
+
+Também inclui um laboratório seguro de ransomware e keylogger em [`malware-simulation-python/`](malware-simulation-python/). Os exemplos usam somente arquivos fictícios, exigem consentimento explícito e adicionam controles para evitar a alteração de diretórios externos. Consulte o README específico para execução e reflexão sobre defesa.
